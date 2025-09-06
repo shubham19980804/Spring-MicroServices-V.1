@@ -1,0 +1,102 @@
+
+---------------------------------------------------common-lib  project -=------------------------------------------------------------------------------
+Step 1:- 
+Open common-lib project comment  or remove maven plug-in dependency (otherwise will get erro for Order service sergice as jar file not proeprly adddes
+into local repor of maven because it is not a plain it is a maven jar) and add packaging as jar tag in POM.
+-- import com.lib.model.Order; imported in OrderEventListene service in inventry mngmt cline project 
+--import com.lib.model.Order;  imported in orderMessegePublisher service in order-mgnt-clinet2 project
+
+(NOTE:- Once this library is installed suucessfully in our local repor delete this project from eclipse workspace othewise jar will see as plain source file
+       folder thus you wont be able to access or import it in above services )
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------order-mgmt-micro-server-project----------------------------------------------------------------------
+
+Step 2:- Build the project and run it. 
+This is just a start server project.
+This will run on server.port=8761
+this Eureka server where server reistery will be done
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka
+Above URL is set to both client application. this server application
+
+Below are two client project services that two services will get resgistered on this server
+
+Once this is up and runing  execute below steps
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------inventory management project clinet--------------------------------------------------------------------
+
+Step 3:-  create microservice_proj DB in mysql (product model)
+
+Step 5:- Start Rabbit MQ service and open-- http://localhost:15672/#/exchanges
+
+Step 4:- mvn clean build and run 
+	==(delete common-lib project from eclipse (if you keep then jar will considered as source folder get error). JAr will get added to locak maven repor)
+	--(server.port=8081  on this port service will get startd)  
+	--(invesntoryQueue and order-queue are created and order-exchange exchange is created in rabbit mq)
+	--(once you run this project this service will get register with  "order-mgmt-micro-server-project" eureka server registry and will keep getting msg on consol)
+
+This project will run on port 8081;-
+
+Step 6 :-  use below API with POST in postman with belo jsin to send data 
+ {
+    "description": "This is android mobile",
+    "name": "Mobile",
+    "quantity": 5
+  }
+  
+http://localhost:8081/inventory/products
+
+Steps 7:- Use same API for acces with get method.
+
+Use this application API to insert , delete, update data in DB as product details
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------order mngmt client 2 project -------------------------------------------------------------
+
+Steps   :- create  order_db  DB in databse (order model)
+Step :- build and run it
+		--(Order table will get created in DB)
+		--(connection is entablished with rabbit MQ queues )
+		--(server.port=8082  on this port service will get startd)
+		--(once you run this project this service will get register with  "order-mgmt-micro-server-project" eureka server registry and will keep getting msg on consols)
+	App will start on server.port=8082
+	
+	
+Use Below URL  for this application :- 
+
+USE post man tool and send below JSON using post method to  and PI to place the order
+{
+    "orderId": "This is android mobile",
+    "product_namename": "Mobile",
+    "Price": 500
+  }
+
+http://localhost:8082/orders/place-order
+
+use the same api using get method to access the placed orders
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+------------------------------------------------------order-Api-gateway-project-1-------------------------------------------------------------------------------
+
+Step :-  Build and Run order-Api-gateway-project-1  project 
+		Netty started on port 8080 (http)
+		
+		In this App all API and end points are difined
+		
+		-- http://localhost:8761/    ---eureka server dashboard
+		-- http://localhost:8761/eureka    -- clinet defauklt zone
+		-- inventory-service
+		-- OrderService
+		
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Note:-   This is version 1 or V.1 project 
+This project has no chanes and it as it as recevived from suraj
+
+this has many issue and does work or cheked upto api gatewayr prpject 

@@ -1,0 +1,10 @@
+com\micro\config\MyBulkThreadConfiguration.class
+com\micro\controller\OrderController.class
+com\micro\config\RabbitMQConfig.class
+com\micro\OrderMgmtClient2project2Application.class
+com\micro\service\OrderService.class
+com\micro\feign\InventoryClient.class
+com\micro\model\Order.class
+com\micro\repository\OrderRepository.class
+com\micro\config\Myconfiguration.class
+com\micro\service\OrderMessagePublisher.class

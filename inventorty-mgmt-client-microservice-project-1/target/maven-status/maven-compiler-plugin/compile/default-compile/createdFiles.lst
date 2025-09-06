@@ -1,0 +1,8 @@
+com\micro\model\Product.class
+com\micro\repository\ProductRepository.class
+com\micro\config\RabbitMQConfig.class
+com\micro\OrderMgmtClientMicroserviceProject1Application.class
+com\micro\service\ProductService.class
+com\micro\controller\InventoryController.class
+com\micro\controller\ProductController.class
+com\micro\service\OrderEventListener.class

@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 21
+Implementation-Title: order-Api-gateway-project-1
+Implementation-Version: 1.1-SNAPSHOT
+Created-By: Maven Integration for Eclipse
+

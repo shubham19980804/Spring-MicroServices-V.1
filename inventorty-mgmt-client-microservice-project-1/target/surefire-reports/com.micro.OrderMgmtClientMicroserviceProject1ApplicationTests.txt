@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.micro.OrderMgmtClientMicroserviceProject1ApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 17.06 s -- in com.micro.OrderMgmtClientMicroserviceProject1ApplicationTests

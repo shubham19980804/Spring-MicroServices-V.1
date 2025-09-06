@@ -1,0 +1,8 @@
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\config\RabbitMQConfig.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\controller\InventoryController.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\controller\ProductController.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\model\Product.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\OrderMgmtClientMicroserviceProject1Application.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\repository\ProductRepository.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\service\OrderEventListener.java
+D:\Project\new_workspace\microservice project\inventorty-mgmt-client-microservice-project-1\src\main\java\com\micro\service\ProductService.java

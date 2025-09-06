@@ -1,0 +1,10 @@
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\config\MyBulkThreadConfiguration.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\config\Myconfiguration.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\config\RabbitMQConfig.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\controller\OrderController.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\feign\InventoryClient.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\model\Order.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\OrderMgmtClient2project2Application.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\repository\OrderRepository.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\service\OrderMessagePublisher.java
+D:\Project\new_workspace\microservice project\order-mgmt-client2-microservice-project-1\src\main\java\com\micro\service\OrderService.java
